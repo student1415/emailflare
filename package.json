@@ -13,7 +13,7 @@
 		"audit": "pnpm audit --audit-level=high"
 	},
 	"devDependencies": {
-		"lefthook": "^2.2.2",
+		"lefthook": "^2.3.3",
 		"prettier": "^3.10.1",
 		"prettier-plugin-astro": "^1.1.2",
 		"tsx": "^4.23.15"
